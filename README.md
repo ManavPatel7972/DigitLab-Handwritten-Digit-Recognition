@@ -50,8 +50,6 @@ anytime while the app window is active to clear the entire drawing, or press
 
 ![DigitLab application demo](./assets/digitlab-demo.gif)
 
-The animated demo displays directly in GitHub. [Open or download the original video](./assets/digitlab-demo.mp4).
-
 ## 6. References
 
 - Python Tkinter: https://docs.python.org/3/library/tkinter.html
