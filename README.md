@@ -48,11 +48,9 @@ anytime while the app window is active to clear the entire drawing, or press
 
 ## 5. App demo
 
-<video src="./assets/digitlab-demo.mp4" controls width="100%">
-  Your browser does not support embedded videos. [Open the demo video](./assets/digitlab-demo.mp4).
-</video>
+![DigitLab application demo](./assets/digitlab-demo.gif)
 
-[Open or download the demo video](./assets/digitlab-demo.mp4).
+The animated demo displays directly in GitHub. [Open or download the original video](./assets/digitlab-demo.mp4).
 
 ## 6. References
 
